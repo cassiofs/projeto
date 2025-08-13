@@ -1,2 +1,4 @@
-mensagem = "Aqui vem outra mensagem"
-print(mensagem)
+def mostramensagem(msg)
+    print(msg)
+
+mostramensagem('Olá, mundo!')
